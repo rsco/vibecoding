@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd /c/repo/vibecoding && npm create vite@latest chore-app -- --template react-ts 2>&1)",
+      "Bash(cd /c/repo/vibecoding/chore-app && npm install 2>&1)",
+      "Bash(cd /c/repo/vibecoding/chore-app && npm install -D tailwindcss@3 postcss autoprefixer 2>&1)",
+      "Bash(cd /c/repo/vibecoding/chore-app && npx tailwindcss init -p 2>&1)",
+      "Bash(cd /c/repo/vibecoding/chore-app && npm run build 2>&1)"
+    ]
+  }
+}
