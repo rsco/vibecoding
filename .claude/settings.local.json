@@ -5,7 +5,8 @@
       "Bash(cd /c/repo/vibecoding/chore-app && npm install 2>&1)",
       "Bash(cd /c/repo/vibecoding/chore-app && npm install -D tailwindcss@3 postcss autoprefixer 2>&1)",
       "Bash(cd /c/repo/vibecoding/chore-app && npx tailwindcss init -p 2>&1)",
-      "Bash(cd /c/repo/vibecoding/chore-app && npm run build 2>&1)"
+      "Bash(cd /c/repo/vibecoding/chore-app && npm run build 2>&1)",
+      "Bash(cd /c/repo/vibecoding && git commit -m \"$\\(cat <<'EOF'\nAdd Office Chore App — Vite + React + TypeScript + Tailwind\n\nBrowser-based chore management app with localStorage persistence.\nFeatures a month calendar view, daily/one-off recurrence, completion\ntracking, and team member management with color-coded assignees.\n\nCo-Authored-By: Claude Sonnet 4.6 <noreply@anthropic.com>\nEOF\n\\)\")"
     ]
   }
 }
